@@ -7,19 +7,19 @@ class Noxc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.20/nox-lang-v2.9.20-macos-arm64.tar.gz"
-      sha256 "1f1392a2f6cd35ba3d948ee112b2b98fe6a33bfcceeb0459b68c0129833c3ac3"
+      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.22/nox-lang-v2.9.22-macos-arm64.tar.gz"
+      sha256 "b30757b69ba43ca91d3a6e2ad6ca7948dddd3fbb0f987696deb2b9fe4943d67f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.20/nox-lang-v2.9.20-linux-arm64.tar.gz"
-      sha256 "1385c7774cab36274ae88ccc548e993d7f5228eae0d413134596d4d0eb0dfdf4"
+      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.22/nox-lang-v2.9.22-linux-arm64.tar.gz"
+      sha256 "81465d87120ac42aa9b1079ca742cdca6410eadcf89787a6e3b38e569ecd19bf"
     end
     on_intel do
-      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.20/nox-lang-v2.9.20-linux-x64.tar.gz"
-      sha256 "227935cb2392f0b7f4dc7f47538cc7cd38382f73485fec000d7c3e9a0e0edf15"
+      url "https://github.com/mburakmmm/nox-lang/releases/download/v2.9.22/nox-lang-v2.9.22-linux-x64.tar.gz"
+      sha256 "cddc083e3a317f4870c4a7a15b39f50627e67aec00e5e708f692b6ba171e4ef3"
     end
   end
 
